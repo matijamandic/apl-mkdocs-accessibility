@@ -1,0 +1,32 @@
+# init(rawValue:)
+
+**Category:** Initializer
+
+**Platforms:** iOS 15.0+, iPadOS 15.0+, Mac Catalyst 15.0+, macOS 12.0+, tvOS 15.0+, visionOS 1.0+, watchOS 8.0+
+
+
+## Declaration
+
+```swift
+init?(rawValue: Int)
+```
+
+## Details
+
+- Accessibility
+- AXChartDescriptor
+- AXChartDescriptor
+- AXChartDescriptor.ContentDirection
+- init(rawValue:)
+
+# init(raw Value:)
+
+## Code Examples
+
+```swift
+init?(rawValue: Int)
+```
+
+---
+
+*Source: [https://developer.apple.com/documentation/accessibility/axchartdescriptor/contentdirection-swift.enum/init(rawvalue:)](https://developer.apple.com/documentation/accessibility/axchartdescriptor/contentdirection-swift.enum/init(rawvalue:))*

@@ -1,0 +1,5 @@
+INFO    -  Building documentation...
+INFO    -  Cleaning site directory
+INFO    -  Documentation built in 4.35 seconds
+INFO    -  [17:35:32] Serving on http://0.0.0.0:9094/
+WARNING -  [17:36:10] "GET /favicon.ico HTTP/1.1" code 404

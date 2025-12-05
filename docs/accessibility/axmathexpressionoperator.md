@@ -1,0 +1,95 @@
+# AXMathExpressionOperator
+
+**Category:** Class
+
+**Platforms:** iOS 18.2+, iPadOS 18.2+, Mac Catalyst 18.2+, macOS 15.2+, tvOS 18.2+, visionOS 2.2+, watchOS 11.2+
+
+
+## Declaration
+
+```swift
+class AXMathExpressionOperator
+```
+
+## Details
+
+## Topics
+- init(content: String)
+- var content: String
+
+## Relationships
+- AXMathExpression
+- CVarArg
+- CustomDebugStringConvertible
+- CustomStringConvertible
+- Equatable
+- Hashable
+- NSObjectProtocol
+- Sendable
+- SendableMetatype
+
+## See Also
+- Math expressions
+- class AXMathExpressionNumber
+- class AXMathExpressionIdentifier
+- class AXMathExpressionText
+- class AXMathExpressionFenced
+- class AXMathExpressionRow
+- class AXMathExpressionTable
+- class AXMathExpressionTableCell
+- class AXMathExpressionTableRow
+- class AXMathExpressionUnderOver
+- class AXMathExpressionSubSuperscript
+- class AXMathExpressionFraction
+- class AXMathExpressionMultiscript
+- class AXMathExpressionRoot
+- protocol AXMathExpressionProvider
+
+# AXMath Expression Operator
+
+## Topics (Grouped)
+### Initializers
+- [initcontent:String)](https://developer.apple.com/documentation/accessibility/axmathexpressionoperator/init(content:)) — (
+
+### Instance Properties
+- [content:String](axmathexpressionoperatorcontent.md) — var
+
+### Inherits From
+- [AXMathExpression](axmathexpression.md)
+
+### Conforms To
+- [CVarArg](https://developer.apple.com/documentation/Swift/CVarArg)
+- [CustomDebugStringConvertible](https://developer.apple.com/documentation/Swift/CustomDebugStringConvertible)
+- [CustomStringConvertible](https://developer.apple.com/documentation/Swift/CustomStringConvertible)
+- [Equatable](https://developer.apple.com/documentation/Swift/Equatable)
+- [Hashable](https://developer.apple.com/documentation/Swift/Hashable)
+- [NSObjectProtocol](https://developer.apple.com/documentation/ObjectiveC/NSObjectProtocol)
+- [Sendable](https://developer.apple.com/documentation/Swift/Sendable)
+- [SendableMetatype](https://developer.apple.com/documentation/Swift/SendableMetatype)
+
+### Math expressions
+- [AXMathExpressionNumber](axmathexpressionnumber.md) — class
+- [AXMathExpressionIdentifier](axmathexpressionidentifier.md) — class
+- [AXMathExpressionText](axmathexpressiontext.md) — class
+- [AXMathExpressionFenced](axmathexpressionfenced.md) — class
+- [AXMathExpressionRow](axmathexpressionrow.md) — class
+- [AXMathExpressionTable](axmathexpressiontable.md) — class
+- [AXMathExpressionTableCell](axmathexpressiontablecell.md) — class
+- [AXMathExpressionTableRow](axmathexpressiontablerow.md) — class
+- [AXMathExpressionUnderOver](axmathexpressionunderover.md) — class
+- [AXMathExpressionSubSuperscript](axmathexpressionsubsuperscript.md) — class
+- [AXMathExpressionFraction](axmathexpressionfraction.md) — class
+- [AXMathExpressionMultiscript](axmathexpressionmultiscript.md) — class
+- [AXMathExpressionRoot](axmathexpressionroot.md) — class
+- [AXMathExpression](axmathexpression.md) — class
+- [AXMathExpressionProvider](axmathexpressionprovider.md) — protocol
+
+## Code Examples
+
+```swift
+class AXMathExpressionOperator
+```
+
+---
+
+*Source: [https://developer.apple.com/documentation/accessibility/axmathexpressionoperator](https://developer.apple.com/documentation/accessibility/axmathexpressionoperator)*

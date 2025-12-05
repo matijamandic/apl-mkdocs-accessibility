@@ -1,0 +1,30 @@
+# accessibilityCustomContentBlock
+
+**Category:** Instance Property
+
+**Platforms:** iOS 17.0+, iPadOS 17.0+, Mac Catalyst 17.0+, macOS 14.0+, tvOS 17.0+, visionOS 1.0+, watchOS 10.0+
+
+
+## Declaration
+
+```swift
+optional var accessibilityCustomContentBlock: AXCustomContentReturnBlock? { get set }
+```
+
+## Details
+
+- Accessibility
+- AXCustomContentProvider
+- accessibilityCustomContentBlock
+
+# accessibility Custom Content Block
+
+## Code Examples
+
+```swift
+optional var accessibilityCustomContentBlock: AXCustomContentReturnBlock? { get set }
+```
+
+---
+
+*Source: [https://developer.apple.com/documentation/accessibility/axcustomcontentprovider/accessibilitycustomcontentblock](https://developer.apple.com/documentation/accessibility/axcustomcontentprovider/accessibilitycustomcontentblock)*

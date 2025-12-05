@@ -1,0 +1,319 @@
+site_name: Apple Accessibility Documentation
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: blue
+    accent: blue
+  features:
+  - navigation.tabs
+  - navigation.expand
+  - navigation.top
+  - search.highlight
+  - content.code.copy
+plugins:
+- search
+markdown_extensions:
+- pymdownx.highlight
+- pymdownx.superfences
+- tables
+- admonition
+- toc
+nav:
+- Home: index.md
+- ACCESSIBILITY:
+  - Accessibility: accessibility/overview.md
+  - Accessibility API: accessibility/accessibility-api.md
+  - Accessibility design for Mac Catalyst: accessibility/accessibility_design_for_mac_catalyst.md
+  - Accessibility for visionOS: accessibility/accessibility-for-visionos.md
+  - Accessibility Inspector: accessibility/accessibility-inspector.md
+  - accessibilityBrailleMapRenderer: accessibility/axbraillemaprendereraccessibilitybraillemaprenderer.md
+  - accessibilityBrailleMapRenderRegion: accessibility/axbraillemaprendereraccessibilitybraillemaprenderregion.md
+  - accessibilityChartDescriptor: accessibility/axchartaccessibilitychartdescriptor.md
+  - accessibilityCustomContent: accessibility/axcustomcontentprovideraccessibilitycustomcontent.md
+  - accessibilityCustomContentBlock: accessibility/axcustomcontentprovideraccessibilitycustomcontentblock.md
+  - accessibilityMathExpression(): accessibility/axmathexpressionprovideraccessibilitymathexpression.md
+  - AccessibilityNotification: accessibility/accessibilitynotification.md
+  - AccessibilityNotification.Announcement: accessibility/accessibilitynotificationannouncement.md
+  - AccessibilityNotification.LayoutChanged: accessibility/accessibilitynotificationlayoutchanged.md
+  - AccessibilityNotification.PageScrolled: accessibility/accessibilitynotificationpagescrolled.md
+  - AccessibilityNotification.ScreenChanged: accessibility/accessibilitynotificationscreenchanged.md
+  - AccessibilityRequest: accessibility/accessibilityrequest.md
+  - AccessibilitySettings: accessibility/accessibilitysettings.md
+  - AccessibilitySettings.Feature: accessibility/accessibilitysettingsfeature.md
+  - AccessibilitySettings.Feature.allowAppsToAddAudioToCalls: accessibility/accessibilitysettingsfeatureallowappstoaddaudiotocalls.md
+  - AccessibilitySettings.Feature.assistiveTouch: accessibility/accessibilitysettingsfeatureassistivetouch.md
+  - AccessibilitySettings.Feature.assistiveTouchDevices: accessibility/accessibilitysettingsfeatureassistivetouchdevices.md
+  - AccessibilitySettings.Feature.dwellControl: accessibility/accessibilitysettingsfeaturedwellcontrol.md
+  - AccessibilitySettings.Feature.personalVoiceAllowAppsToRequestToUse: accessibility/accessibilitysettingsfeaturepersonalvoiceallowappstorequesttouse.md
+  - AccessibilityTechnology: accessibility/accessibilitytechnology.md
+  - additionalAxes: accessibility/axchartdescriptoradditionalaxes-2adwh.md
+  - additionalValues: accessibility/axdatapointadditionalvalues.md
+  - Animated images: accessibility/animated-images.md
+  - animatedImagesEnabled: accessibility/accessibilitysettingsanimatedimagesenabled.md
+  - animatedImagesEnabledDidChangeNotification: accessibility/accessibilitysettingsanimatedimagesenableddidchangenotification.md
+  - appNotEntitled: accessibility/axfeatureoverridesessionerror-swiftstructappnotentitled.md
+  - Assistive Access: accessibility/assistive-access.md
+  - Assistive technologies: accessibility/assistive-technologies.md
+  - attributedLabel: accessibility/axdatapointattributedlabel.md
+  - attributedLabel: accessibility/axcustomcontentattributedlabel.md
+  - attributedName: accessibility/axdataseriesdescriptorattributedname.md
+  - attributedTitle: accessibility/axchartdescriptorattributedtitle.md
+  - attributedTitle: accessibility/axdataaxisdescriptorattributedtitle.md
+  - attributedValue: accessibility/axcustomcontentattributedvalue.md
+  - Audio graphs: accessibility/audio-graphs.md
+  - automation: accessibility/accessibilitytechnologyautomation.md
+  - AXAnimatedImagesEnabled(): accessibility/axanimatedimagesenabled.md
+  - AXBrailleMap: accessibility/axbraillemap.md
+  - AXBrailleMapRenderer: accessibility/axbraillemaprenderer.md
+  - AXBrailleTable: accessibility/axbrailletable.md
+  - AXBrailleTranslationResult: accessibility/axbrailletranslationresult.md
+  - AXBrailleTranslator: accessibility/axbrailletranslator.md
+  - AXCategoricalDataAxisDescriptor: accessibility/axcategoricaldataaxisdescriptor.md
+  - AXChart: accessibility/axchart.md
+  - AXChartDescriptor: accessibility/axchartdescriptor.md
+  - AXChartDescriptor.ContentDirection: accessibility/axchartdescriptorcontentdirection-swiftenum.md
+  - AXChartDescriptor.ContentDirection.bottomToTop: accessibility/axchartdescriptorcontentdirection-swiftenumbottomtotop.md
+  - AXChartDescriptor.ContentDirection.leftToRight: accessibility/axchartdescriptorcontentdirection-swiftenumlefttoright.md
+  - AXChartDescriptor.ContentDirection.radialClockwise: accessibility/axchartdescriptorcontentdirection-swiftenumradialclockwise.md
+  - AXChartDescriptor.ContentDirection.radialCounterClockwise: accessibility/axchartdescriptorcontentdirection-swiftenumradialcounterclockwise.md
+  - AXChartDescriptor.ContentDirection.rightToLeft: accessibility/axchartdescriptorcontentdirection-swiftenumrighttoleft.md
+  - AXChartDescriptor.ContentDirection.topToBottom: accessibility/axchartdescriptorcontentdirection-swiftenumtoptobottom.md
+  - AXCustomContent: accessibility/axcustomcontent.md
+  - AXCustomContent.Importance: accessibility/axcustomcontentimportance-swiftenum.md
+  - AXCustomContent.Importance.default: accessibility/axcustomcontentimportance-swiftenumdefault.md
+  - AXCustomContent.Importance.high: accessibility/axcustomcontentimportance-swiftenumhigh.md
+  - AXCustomContentProvider: accessibility/axcustomcontentprovider.md
+  - AXCustomContentReturnBlock: accessibility/axcustomcontentreturnblock.md
+  - AXDataAxisDescriptor: accessibility/axdataaxisdescriptor.md
+  - AXDataPoint: accessibility/axdatapoint.md
+  - AXDataPoint.Value.category(_:): accessibility/axdatapointvaluecategory_.md
+  - AXDataPoint.Value.number(_:): accessibility/axdatapointvaluenumber_.md
+  - AXDataPointValue: accessibility/axdatapointvalue.md
+  - AXDataSeriesDescriptor: accessibility/axdataseriesdescriptor.md
+  - AXFeatureOverrideSession: accessibility/axfeatureoverridesession.md
+  - AXFeatureOverrideSession.Options: accessibility/axfeatureoverridesessionoptions.md
+  - AXFeatureOverrideSessionError: accessibility/axfeatureoverridesessionerror-swiftstruct.md
+  - AXFeatureOverrideSessionError.Code: accessibility/axfeatureoverridesessionerror-swiftstructcode.md
+  - AXFeatureOverrideSessionError.Code.appNotEntitled: accessibility/axfeatureoverridesessionerror-swiftstructcodeappnotentitled.md
+  - AXFeatureOverrideSessionError.Code.overrideIsAlreadyActive: accessibility/axfeatureoverridesessionerror-swiftstructcodeoverrideisalreadyactive.md
+  - AXFeatureOverrideSessionError.Code.overrideNotFoundForUUID: accessibility/axfeatureoverridesessionerror-swiftstructcodeoverridenotfoundforuuid.md
+  - AXFeatureOverrideSessionError.Code.undefined: accessibility/axfeatureoverridesessionerror-swiftstructcodeundefined.md
+  - AXFeatureOverrideSessionErrorDomain: accessibility/axfeatureoverridesessionerrordomain.md
+  - AXFeatureOverrideSessionManager: accessibility/axfeatureoverridesessionmanager.md
+  - AXLiveAudioGraph: accessibility/axliveaudiograph.md
+  - AXMathExpression: accessibility/axmathexpression.md
+  - AXMathExpressionFenced: accessibility/axmathexpressionfenced.md
+  - AXMathExpressionFraction: accessibility/axmathexpressionfraction.md
+  - AXMathExpressionIdentifier: accessibility/axmathexpressionidentifier.md
+  - AXMathExpressionMultiscript: accessibility/axmathexpressionmultiscript.md
+  - AXMathExpressionNumber: accessibility/axmathexpressionnumber.md
+  - AXMathExpressionOperator: accessibility/axmathexpressionoperator.md
+  - AXMathExpressionProvider: accessibility/axmathexpressionprovider.md
+  - AXMathExpressionRoot: accessibility/axmathexpressionroot.md
+  - AXMathExpressionRow: accessibility/axmathexpressionrow.md
+  - AXMathExpressionSubSuperscript: accessibility/axmathexpressionsubsuperscript.md
+  - AXMathExpressionTable: accessibility/axmathexpressiontable.md
+  - AXMathExpressionTableCell: accessibility/axmathexpressiontablecell.md
+  - AXMathExpressionTableRow: accessibility/axmathexpressiontablerow.md
+  - AXMathExpressionText: accessibility/axmathexpressiontext.md
+  - AXMathExpressionUnderOver: accessibility/axmathexpressionunderover.md
+  - AXMFiHearingDevice: accessibility/axmfihearingdevice.md
+  - AXMFiHearingDevice.Ear: accessibility/axmfihearingdeviceear.md
+  - AXNameFromColor(_:): accessibility/axnamefromcolor_.md
+  - AXNumericDataAxisDescriptor: accessibility/axnumericdataaxisdescriptor.md
+  - AXNumericDataAxisDescriptor.ScaleType: accessibility/axnumericdataaxisdescriptorscaletype-swiftenum.md
+  - AXNumericDataAxisDescriptor.ScaleType.linear: accessibility/axnumericdataaxisdescriptorscaletype-swiftenumlinear.md
+  - AXNumericDataAxisDescriptor.ScaleType.ln: accessibility/axnumericdataaxisdescriptorscaletype-swiftenumln.md
+  - AXNumericDataAxisDescriptor.ScaleType.log10: accessibility/axnumericdataaxisdescriptorscaletype-swiftenumlog10.md
+  - AXPrefersHeadAnchorAlternative(): accessibility/axprefersheadanchoralternative.md
+  - AXPrefersHorizontalTextLayout(): accessibility/axprefershorizontaltextlayout.md
+  - backTranslateBraille(_:): accessibility/axbrailletranslatorbacktranslatebraille_.md
+  - baseExpression: accessibility/axmathexpressionunderoverbaseexpression.md
+  - baseExpression: accessibility/axmathexpressionsubsuperscriptbaseexpression.md
+  - baseExpression: accessibility/axmathexpressionmultiscriptbaseexpression.md
+  - beginOverrideSession(enabling:disabling:): accessibility/axfeatureoverridesessionmanagerbeginoverridesessionenablingdisabling.md
+  - both: accessibility/axmfihearingdeviceearboth.md
+  - Braille displays: accessibility/braille-displays.md
+  - category: accessibility/axdatapointvaluecategory.md
+  - categoryOrder: accessibility/axcategoricaldataaxisdescriptorcategoryorder.md
+  - closeString: accessibility/axmathexpressionfencedclosestring.md
+  - Cognitive: accessibility/cognitive.md
+  - content: accessibility/axmathexpressionnumbercontent.md
+  - content: accessibility/axmathexpressionidentifiercontent.md
+  - content: accessibility/axmathexpressionoperatorcontent.md
+  - content: accessibility/axmathexpressiontextcontent.md
+  - contentDirection: accessibility/axchartdescriptorcontentdirection-swiftproperty.md
+  - contentFrame: accessibility/axchartdescriptorcontentframe.md
+  - current: accessibility/accessibilityrequestcurrent.md
+  - Customized accessibility content: accessibility/customized-accessibility-content.md
+  - dataPoints: accessibility/axdataseriesdescriptordatapoints.md
+  - defaultTable(for:): accessibility/axbrailletabledefaulttablefor.md
+  - Delivering an exceptional accessibility experience: accessibility/delivering_an_exceptional_accessibility_experience.md
+  - denimonatorExpression: accessibility/axmathexpressionfractiondenimonatorexpression.md
+  - dimensions: accessibility/axbraillemapdimensions.md
+  - end(_:): accessibility/axfeatureoverridesessionmanagerend_.md
+  - Enhancing the accessibility of your SwiftUI app: accessibility/enhancing-the-accessibility-of-your-swiftui-app.md
+  - errorDomain: accessibility/axfeatureoverridesessionerror-swiftstructerrordomain.md
+  - expressions: accessibility/axmathexpressionfencedexpressions.md
+  - expressions: accessibility/axmathexpressionrowexpressions.md
+  - expressions: accessibility/axmathexpressiontableexpressions.md
+  - expressions: accessibility/axmathexpressiontablecellexpressions.md
+  - expressions: accessibility/axmathexpressiontablerowexpressions.md
+  - fullKeyboardAccess: accessibility/accessibilitytechnologyfullkeyboardaccess.md
+  - grayscale: accessibility/axfeatureoverridesessionoptionsgrayscale.md
+  - gridlinePositions: accessibility/axnumericdataaxisdescriptorgridlinepositions-5cfmw.md
+  - Hearing: accessibility/hearing.md
+  - Hearing device support: accessibility/hearing-device-support.md
+  - height(at:): accessibility/axbraillemapheightat.md
+  - Horizontal text: accessibility/horizontal-text.md
+  - hoverText: accessibility/accessibilitytechnologyhovertext.md
+  - identifier: accessibility/axbrailletableidentifier.md
+  - importance: accessibility/axcustomcontentimportance-swiftproperty.md
+  - init(): accessibility/accessibilitysettingsinit.md
+  - init(_:): accessibility/accessibilitynotificationpagescrolledinit_-2lkx.md
+  - init(_:): accessibility/accessibilitynotificationpagescrolledinit_-39fee.md
+  - init(_:): accessibility/accessibilitynotificationpagescrolledinit_-28520.md
+  - init(_:): accessibility/accessibilitynotificationscreenchangedinit_.md
+  - init(_:): accessibility/accessibilitynotificationlayoutchangedinit_.md
+  - init(_:): accessibility/accessibilitynotificationannouncementinit_-btpf.md
+  - init(_:): accessibility/accessibilitynotificationannouncementinit_-46byj.md
+  - init(_:): accessibility/accessibilitynotificationannouncementinit_-621va.md
+  - init(attributedLabel:attributedValue:): accessibility/axcustomcontentinitattributedlabelattributedvalue.md
+  - init(attributedName:isContinuous:dataPoints:): accessibility/axdataseriesdescriptorinitattributednameiscontinuousdatapoints.md
+  - init(attributedTitle:categoryOrder:): accessibility/axcategoricaldataaxisdescriptorinitattributedtitlecategoryorder.md
+  - init(attributedTitle:range:gridlinePositions:valueDescriptionProvider:): accessibility/axnumericdataaxisdescriptorinitattributedtitlerangegridlinepositionsvaluedescriptionprovider.md
+  - init(attributedTitle:summary:xAxis:yAxis:additionalAxes:series:): accessibility/axchartdescriptorinitattributedtitlesummaryxaxisyaxisadditionalaxesseries.md
+  - init(baseExpression:prescriptExpressions:postscriptExpressions:): accessibility/axmathexpressionmultiscriptinitbaseexpressionprescriptexpressionspostscriptexpressions.md
+  - init(baseExpression:subscriptExpressions:superscriptExpressions:): accessibility/axmathexpressionsubsuperscriptinitbaseexpressionsubscriptexpressionssuperscriptexpressions.md
+  - init(baseExpression:underExpression:overExpression:): accessibility/axmathexpressionunderoverinitbaseexpressionunderexpressionoverexpression.md
+  - init(brailleTable:): accessibility/axbrailletranslatorinitbrailletable.md
+  - init(coder:): accessibility/axbraillemapinitcoder.md
+  - init(coder:): accessibility/axcustomcontentinitcoder.md
+  - init(content:): accessibility/axmathexpressionnumberinitcontent.md
+  - init(content:): accessibility/axmathexpressionidentifierinitcontent.md
+  - init(content:): accessibility/axmathexpressionoperatorinitcontent.md
+  - init(content:): accessibility/axmathexpressiontextinitcontent.md
+  - init(expressions:): accessibility/axmathexpressionrowinitexpressions.md
+  - init(expressions:): accessibility/axmathexpressiontableinitexpressions.md
+  - init(expressions:): accessibility/axmathexpressiontablecellinitexpressions.md
+  - init(expressions:): accessibility/axmathexpressiontablerowinitexpressions.md
+  - init(expressions:open:close:): accessibility/axmathexpressionfencedinitexpressionsopenclose.md
+  - init(identifier:): accessibility/axbrailletableinitidentifier.md
+  - init(label:value:): accessibility/axcustomcontentinitlabelvalue.md
+  - init(name:isContinuous:dataPoints:): accessibility/axdataseriesdescriptorinitnameiscontinuousdatapoints.md
+  - init(numeratorExpression:denimonatorExpression:): accessibility/axmathexpressionfractioninitnumeratorexpressiondenimonatorexpression.md
+  - init(radicandExpressions:rootIndexExpression:): accessibility/axmathexpressionrootinitradicandexpressionsrootindexexpression.md
+  - init(rawValue:): accessibility/accessibilitytechnologyinitrawvalue.md
+  - init(rawValue:): accessibility/axfeatureoverridesessionoptionsinitrawvalue.md
+  - init(rawValue:): accessibility/axfeatureoverridesessionerror-swiftstructcodeinitrawvalue.md
+  - init(rawValue:): accessibility/axmfihearingdeviceearinitrawvalue.md
+  - init(rawValue:): accessibility/accessibilitysettingsfeatureinitrawvalue.md
+  - init(rawValue:): accessibility/axchartdescriptorcontentdirection-swiftenuminitrawvalue.md
+  - init(rawValue:): accessibility/axnumericdataaxisdescriptorscaletype-swiftenuminitrawvalue.md
+  - init(rawValue:): accessibility/axcustomcontentimportance-swiftenuminitrawvalue.md
+  - init(title:categoryOrder:): accessibility/axcategoricaldataaxisdescriptorinittitlecategoryorder.md
+  - init(title:range:gridlinePositions:valueDescriptionProvider:): accessibility/axnumericdataaxisdescriptorinittitlerangegridlinepositionsvaluedescriptionprovider.md
+  - init(title:summary:xAxis:yAxis:additionalAxes:series:): accessibility/axchartdescriptorinittitlesummaryxaxisyaxisadditionalaxesseries.md
+  - init(x:y:additionalValues:label:): accessibility/axdatapointinitxyadditionalvalueslabel-4v3sb.md
+  - init(x:y:additionalValues:label:): accessibility/axdatapointinitxyadditionalvalueslabel-83xvg.md
+  - 'initWithX:y:': accessibility/axdatapointinitwithxy.md
+  - 'initWithX:y:additionalValues:': accessibility/axdatapointinitwithxyadditionalvalues.md
+  - 'initWithX:y:additionalValues:label:': accessibility/axdatapointinitwithxyadditionalvalueslabel.md
+  - inputIndex(forResultIndex:): accessibility/axbrailletranslationresultinputindexforresultindex.md
+  - Inspecting the accessibility of the screens in your app: accessibility/inspecting-the-accessibility-of-screens.md
+  - Integrating accessibility into your app: accessibility/integrating-accessibility-into-your-app.md
+  - invertColors: accessibility/axfeatureoverridesessionoptionsinvertcolors.md
+  - isAssistiveAccessEnabled: accessibility/accessibilitysettingsisassistiveaccessenabled.md
+  - isContinuous: accessibility/axdataseriesdescriptoriscontinuous.md
+  - isEightDot: accessibility/axbrailletableiseightdot.md
+  - label: accessibility/axdatapointlabel.md
+  - label: accessibility/axcustomcontentlabel.md
+  - language: accessibility/axbrailletablelanguage-3stsd.md
+  - languageAgnosticTables(): accessibility/axbrailletablelanguageagnostictables.md
+  - left: accessibility/axmfihearingdeviceearleft.md
+  - locales: accessibility/axbrailletablelocales.md
+  - localizedName: accessibility/axbrailletablelocalizedname.md
+  - localizedProviderName: accessibility/axbrailletablelocalizedprovidername.md
+  - Mobility: accessibility/mobility.md
+  - name: accessibility/axdataseriesdescriptorname.md
+  - number: accessibility/axdatapointvaluenumber.md
+  - numeratorExpression: accessibility/axmathexpressionfractionnumeratorexpression.md
+  - openSettings(for:): accessibility/accessibilitysettingsopensettingsfor.md
+  - openString: accessibility/axmathexpressionfencedopenstring.md
+  - Optimizing your app for Assistive Access: accessibility/optimizing-your-app-for-assistive-access.md
+  - overExpression: accessibility/axmathexpressionunderoveroverexpression.md
+  - overrideIsAlreadyActive: accessibility/axfeatureoverridesessionerror-swiftstructoverrideisalreadyactive.md
+  - overrideNotFoundForUUID: accessibility/axfeatureoverridesessionerror-swiftstructoverridenotfoundforuuid.md
+  - pairedDeviceIdentifiers(): accessibility/axmfihearingdevicepaireddeviceidentifiers.md
+  - pairedUUIDsDidChangeNotification: accessibility/axmfihearingdevicepaireduuidsdidchangenotification.md
+  - Performing accessibility audits for your app: accessibility/performing-accessibility-audits-for-your-app.md
+  - Performing accessibility testing for your app: accessibility/performing-accessibility-testing-for-your-app.md
+  - postscriptExpressions: accessibility/axmathexpressionmultiscriptpostscriptexpressions.md
+  - prefersActionSliderAlternative: accessibility/accessibilitysettingsprefersactionslideralternative.md
+  - prefersActionSliderAlternativeDidChangeNotification: accessibility/accessibilitysettingsprefersactionslideralternativedidchangenotification.md
+  - prefersHeadAnchorAlternative: accessibility/accessibilitysettingsprefersheadanchoralternative.md
+  - prefersHeadAnchorAlternativeDidChangeNotification: accessibility/accessibilitysettingsprefersheadanchoralternativedidchangenotification.md
+  - prefersHorizontalTextLayout: accessibility/accessibilitysettingsprefershorizontaltextlayout.md
+  - prefersHorizontalTextLayoutDidChangeNotification: accessibility/accessibilitysettingsprefershorizontaltextlayoutdidchangenotification.md
+  - prefersNonBlinkingTextInsertionIndicator: accessibility/accessibilitysettingsprefersnonblinkingtextinsertionindicator.md
+  - prefersNonBlinkingTextInsertionIndicatorDidChangeNotification: accessibility/accessibilitysettingsprefersnonblinkingtextinsertionindicatordidchangenotification.md
+  - prescriptExpressions: accessibility/axmathexpressionmultiscriptprescriptexpressions.md
+  - present(_:): accessibility/axbraillemappresent_.md
+  - providerIdentifier: accessibility/axbrailletableprovideridentifier.md
+  - radicandExpressions: accessibility/axmathexpressionrootradicandexpressions.md
+  - range: accessibility/axnumericdataaxisdescriptorrange.md
+  - Representing chart data as an audio graph: accessibility/representing-chart-data-as-an-audio-graph.md
+  - resultString: accessibility/axbrailletranslationresultresultstring.md
+  - right: accessibility/axmfihearingdeviceearright.md
+  - rootIndexExpression: accessibility/axmathexpressionrootrootindexexpression.md
+  - scaleType: accessibility/axnumericdataaxisdescriptorscaletype-swiftproperty.md
+  - series: accessibility/axchartdescriptorseries.md
+  - setHeight(_:at:): accessibility/axbraillemapsetheight_at.md
+  - sharedInstance: accessibility/axfeatureoverridesessionmanagersharedinstance.md
+  - showBordersEnabled: accessibility/accessibilitysettingsshowbordersenabled.md
+  - showBordersEnabledStatusDidChangeNotification: accessibility/accessibilitysettingsshowbordersenabledstatusdidchangenotification.md
+  - speakScreen: accessibility/accessibilitytechnologyspeakscreen.md
+  - Speech: accessibility/speech.md
+  - start(): accessibility/axliveaudiographstart.md
+  - stop(): accessibility/axliveaudiographstop.md
+  - streamingEar(): accessibility/axmfihearingdevicestreamingear.md
+  - streamingEarDidChangeNotification: accessibility/axmfihearingdevicestreamingeardidchangenotification.md
+  - subscript(_:): accessibility/axbraillemapsubscript_.md
+  - subscriptExpressions: accessibility/axmathexpressionsubsuperscriptsubscriptexpressions.md
+  - summary: accessibility/axchartdescriptorsummary.md
+  - superscriptExpressions: accessibility/axmathexpressionsubsuperscriptsuperscriptexpressions.md
+  - supportedLocales(): accessibility/axbrailletablesupportedlocales.md
+  - supportsBidirectionalStreaming(): accessibility/axmfihearingdevicesupportsbidirectionalstreaming.md
+  - Switch Control: accessibility/switch-control.md
+  - switchControl: accessibility/accessibilitytechnologyswitchcontrol.md
+  - tables(for:): accessibility/axbrailletabletablesfor.md
+  - technology: accessibility/accessibilityrequesttechnology.md
+  - Testing system accessibility features in your app: accessibility/testing-system-accessibility-features-in-your-app.md
+  - title: accessibility/axchartdescriptortitle.md
+  - title: accessibility/axdataaxisdescriptortitle.md
+  - translatePrintText(_:): accessibility/axbrailletranslatortranslateprinttext_.md
+  - undefined: accessibility/axfeatureoverridesessionerror-swiftstructundefined.md
+  - underExpression: accessibility/axmathexpressionunderoverunderexpression.md
+  - updateValue(_:): accessibility/axliveaudiographupdatevalue_.md
+  - value: accessibility/axcustomcontentvalue.md
+  - valueDescriptionProvider: accessibility/axnumericdataaxisdescriptorvaluedescriptionprovider.md
+  - 'valueWithCategory:': accessibility/axdatapointvaluevaluewithcategory.md
+  - 'valueWithNumber:': accessibility/axdatapointvaluevaluewithnumber.md
+  - Vision: accessibility/vision.md
+  - Voice Control: accessibility/voice-control.md
+  - voiceControl: accessibility/accessibilitytechnologyvoicecontrol.md
+  - voiceControl: accessibility/axfeatureoverridesessionoptionsvoicecontrol.md
+  - VoiceOver: accessibility/voiceover.md
+  - voiceOver: accessibility/accessibilitytechnologyvoiceover.md
+  - voiceOver: accessibility/axfeatureoverridesessionoptionsvoiceover.md
+  - 'WWDC21 Challenge: Large Text Challenge': accessibility/wwdc21_challenge_large_text_challenge.md
+  - 'WWDC21 Challenge: Speech Synthesizer Simulator': accessibility/wwdc21_challenge_speech_synthesizer_simulator.md
+  - 'WWDC21 Challenge: VoiceOver Maze': accessibility/wwdc21_challenge_voiceover_maze.md
+  - 'WWDC22 Challenge: Learn Switch Control through gaming': accessibility/wwdc22_challenge_learn_switch_control_through_gaming.md
+  - xAxis: accessibility/axchartdescriptorxaxis-7sb9a.md
+  - xValue: accessibility/axdatapointxvalue.md
+  - yAxis: accessibility/axchartdescriptoryaxis.md
+  - yValue: accessibility/axdatapointyvalue.md
+  - zoom: accessibility/accessibilitytechnologyzoom.md
+  - zoom: accessibility/axfeatureoverridesessionoptionszoom.md
